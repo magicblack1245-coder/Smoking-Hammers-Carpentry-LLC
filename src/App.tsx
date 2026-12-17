@@ -32,7 +32,7 @@ type Project = ImageAsset & {
   description: string;
 };
 
-const logo = '/image.png';
+const logo = '/logo-transparent.png';
 const images = {
   deck: {
     src: 'https://images.pexels.com/photos/41511180/pexels-photo-41511180.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',

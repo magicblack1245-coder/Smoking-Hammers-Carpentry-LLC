@@ -665,7 +665,7 @@ body { background: #fff; }
 html, body { background: #171a20; color: #f1f3f6; }
 .site-header { border-bottom: 1px solid rgba(255,255,255,.07); background: rgba(17,20,25,.97); color: #f1f3f6; }
 .site-header--scrolled { border-bottom-color: rgba(164,195,230,.15); box-shadow: 0 12px 30px rgba(0,0,0,.32); }
-.brand-mark img, .brand-mark--compact img { mix-blend-mode: lighten; }
+.brand-mark img, .brand-mark--compact img { mix-blend-mode: normal; }
 .main-nav button, .main-nav button:hover, .main-nav button.active { color: #d9e0e9; }
 .main-nav button.active::after { background: #7399c6; }
 .header-cta, .nav-mobile-cta, .button { background: #5278a5; color: #fff; }
