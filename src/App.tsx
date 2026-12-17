@@ -219,11 +219,11 @@ function Footer({ navigate }: { navigate: (page: PageKey) => void }) {
 function Loader() {
   const [visible, setVisible] = useState(true);
   useEffect(() => {
-    const timer = window.setTimeout(() => setVisible(false), 1150);
+    const timer = window.setTimeout(() => setVisible(false), window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 100 : 1900);
     return () => window.clearTimeout(timer);
   }, []);
   if (!visible) return null;
-  return <div className="page-loader" aria-label="Loading Smoking Hammers Carpentry"><div className="loader-ring" /><img src={logo} alt="" /><span>Built with intention</span></div>;
+  return <div className="page-loader" role="status" aria-label="Loading Smoking Hammers Carpentry"><div className="loader-emblem"><div className="loader-ring" /><Hammer size={30} strokeWidth={1.5} /></div><div className="loader-name">SMOKING HAMMERS <span>CARPENTRY, LLC</span></div><div className="loader-rule"><span /></div><p>CRAFTED WITH CARE IN NEW HAMPSHIRE</p></div>;
 }
 
 function BackToTop() {
